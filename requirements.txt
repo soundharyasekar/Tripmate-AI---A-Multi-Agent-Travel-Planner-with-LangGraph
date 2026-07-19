@@ -1,0 +1,17 @@
+langgraph==1.2.2 # to create the agent workflow
+langchain==1.3.2 # to load llm
+langchain-groq==1.1.3 #
+langchain-community==0.4.2
+langchain-tavily==0.2.18 
+psycopg[binary]==3.3.4 #for db
+psycopg_pool==3.3.1 #for db
+python-dotenv==1.2.2 #
+tavily-python==0.7.24 #
+requests==2.34.2
+langgraph-checkpoint-postgres==3.1.0 # for db its a dependency to save the checkpoints
+airportsdata==20260315 # for getting flight information
+pycountry==26.2.16 # all country information 
+fastapi==0.136.3 #to connect b/w frontend and backend and development also
+uvicorn==0.48.0 # its help to launch fast api 
+jinja2==3.1.6 #templates 
+#note: versions are necessary to avoid confusions bcz each and every month versions will update so it will be difficult if u wont mention the version
